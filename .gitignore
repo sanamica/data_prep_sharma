@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+netflix.duckdb
+netflix.duckdb.wal
+netflix_titles.csv.zip
+netflix_titles.csv/
